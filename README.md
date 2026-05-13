@@ -1,0 +1,2 @@
+# Parcial2_CarlosDavidJuarez_Computacion
+Parcial 2 Computacion
